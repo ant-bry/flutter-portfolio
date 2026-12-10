@@ -1,5 +1,5 @@
-import 'bootstrap.dart';
-import 'config/app_config.dart';
+import 'package:portfolio/bootstrap.dart';
+import 'package:portfolio/core/config/app_config.dart';
 
 /// Default entry point: reads `--dart-define=ENV`, falling back to development.
 ///

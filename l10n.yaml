@@ -1,0 +1,12 @@
+# Flutter's gen-l10n config. Strings live in lib/core/l10n/arb/; the Dart
+# classes are generated into lib/core/l10n/gen/ on `flutter pub get`,
+# `flutter run` and `flutter build` (or run `make l10n` / `flutter gen-l10n`).
+#
+# To add a language: copy app_en.arb to app_<locale>.arb (e.g. app_es.arb),
+# translate the values and regenerate. supportedLocales picks it up on its own.
+arb-dir: lib/core/l10n/arb
+template-arb-file: app_en.arb
+output-dir: lib/core/l10n/gen
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false

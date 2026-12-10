@@ -15,6 +15,13 @@
       "args": ["--flavor", "development"]
     },
     {
+      "name": "Development (bundled content)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_development.dart",
+      "toolArgs": ["--dart-define=BUNDLED_CONTENT=true"]
+    },
+    {
       "name": "Production (profile)",
       "request": "launch",
       "type": "dart",

@@ -1,0 +1,88 @@
+{
+  "@@locale": "en",
+
+  "navHome": "Home",
+  "navAbout": "About",
+  "navSkills": "Skills",
+  "navWork": "Work",
+  "navExperience": "Experience",
+  "navContact": "Contact",
+  "navMenuTooltip": "Menu",
+  "@navMenuTooltip": { "description": "Tooltip on the hamburger button that opens the drawer on mobile." },
+
+  "themeSwitchToLight": "Light mode",
+  "@themeSwitchToLight": { "description": "Tooltip on the theme toggle while the dark theme is showing." },
+  "themeSwitchToDark": "Dark mode",
+  "@themeSwitchToDark": { "description": "Tooltip on the theme toggle while the light theme is showing." },
+
+  "resumeButton": "Résumé",
+  "resumeDownload": "Download résumé",
+  "resumeFull": "Full résumé",
+
+  "heroViewWork": "View my work",
+  "heroGetInTouch": "Get in touch",
+
+  "aboutTitle": "A developer who ships",
+  "aboutHighlightsTitle": "What I bring",
+
+  "skillsTitle": "Tools I reach for",
+  "skillsIntro": "The stack I use day to day — grouped the way I actually think about a build.",
+
+  "projectsTitle": "Selected projects",
+  "projectsIntro": "A few things I've designed, built and shipped. Each one links to the code or the store listing.",
+  "projectLinkCode": "Code",
+  "projectLinkLive": "Live",
+  "projectLinkCaseStudy": "Case study",
+
+  "experienceTitle": "Where I've worked",
+  "experienceCurrentBadge": "Now",
+  "@experienceCurrentBadge": { "description": "Badge on the timeline entry for the current job." },
+
+  "contactEmailLabel": "Email",
+  "contactPhoneLabel": "Phone",
+  "contactEmailSubject": "Project enquiry",
+  "@contactEmailSubject": { "description": "Subject line pre-filled in the visitor's mail client." },
+  "contactSendEmail": "Send me an email",
+  "contactCopyAddress": "Copy address",
+  "contactEmailCopied": "Email copied",
+  "contactElsewhere": "Elsewhere",
+
+  "footerCopyright": "© {year} {name} · {note}",
+  "@footerCopyright": {
+    "description": "Footer line. year is the current year, name and note come from the portfolio config.",
+    "placeholders": {
+      "year": { "type": "String", "example": "2026" },
+      "name": { "type": "String", "example": "Jane Doe" },
+      "note": { "type": "String", "example": "Built with Flutter" }
+    }
+  },
+  "footerBackToTop": "Back to top",
+
+  "loadFailedMessage": "Could not load the portfolio content.",
+  "@loadFailedMessage": { "description": "Shown when content fails to load for a reason without a more specific message." },
+  "loadFailedOffline": "Couldn't reach the server. Check your connection and try again.",
+  "@loadFailedOffline": { "description": "Shown when the device is offline or the API can't be reached." },
+  "loadFailedTimeout": "The server is taking too long to respond.",
+  "@loadFailedTimeout": { "description": "Shown when a request to the API times out." },
+  "loadFailedServer": "The server ran into a problem. Please try again in a moment.",
+  "@loadFailedServer": { "description": "Shown when the API answers with a 5xx error." },
+  "refreshFailed": "Couldn't refresh — showing the last loaded content.",
+  "@refreshFailed": { "description": "Snackbar shown when reloading fails but earlier content is still on screen." },
+  "retryButton": "Try again",
+
+  "couldNotOpenUrl": "Could not open {url}",
+  "@couldNotOpenUrl": {
+    "placeholders": {
+      "url": { "type": "String", "example": "https://example.com" }
+    }
+  },
+
+  "notFoundTitle": "Page not found",
+  "notFoundMessage": "There's nothing at {path}.",
+  "@notFoundMessage": {
+    "placeholders": {
+      "path": { "type": "String", "example": "/blog" }
+    }
+  },
+  "notFoundBackHome": "Back to home"
+}

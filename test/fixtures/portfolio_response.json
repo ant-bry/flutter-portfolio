@@ -1,0 +1,371 @@
+{
+  "profile": {
+    "id": 1,
+    "name": "Anthony Bryan Pagarigan",
+    "role": "Flutter Developer",
+    "tagline": "I build fast, accessible cross-platform apps from a single Dart codebase — iOS, Android, web and desktop.",
+    "location": "Manila, Philippines",
+    "availability": "Open to new projects",
+    "initials": "YN",
+    "avatarUrl": null,
+    "email": "you@example.com",
+    "phone": null,
+    "resumeUrl": "https://example.com/resume.pdf",
+    "aboutParagraphs": [
+      "I'm a Flutter developer who cares about the details users feel: cold start time, jank-free scrolling, and interfaces that behave the same on a budget Android phone as on a MacBook.",
+      "Most of my work is product engineering — turning a rough spec into a shipped app: architecture, state management, CI/CD, store releases, and the unglamorous work of keeping a codebase healthy after v1.",
+      "Outside of client work I write about Dart internals, maintain a couple of open-source packages, and mentor developers making the jump to Flutter."
+    ],
+    "highlights": [
+      "Clean Architecture + Riverpod / Bloc",
+      "Melos monorepos & federated plugins",
+      "Golden tests and >80% coverage",
+      "Fastlane + GitHub Actions release pipelines"
+    ],
+    "contactHeadline": "Let's build something",
+    "contactBlurb": "I'm currently taking on new Flutter work — product builds, rescues, and performance audits. Tell me what you're making and I'll reply within a day.",
+    "footerNote": "Built with Flutter.",
+    "createdAt": "2026-12-10T00:34:27.331Z",
+    "updatedAt": "2026-12-10T00:34:27.331Z"
+  },
+  "socials": [
+    {
+      "id": 1,
+      "position": 0,
+      "label": "GitHub",
+      "icon": "code_rounded",
+      "url": "https://github.com/yourhandle",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "label": "LinkedIn",
+      "icon": "business_center_outlined",
+      "url": "https://linkedin.com/in/yourhandle",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "label": "pub.dev",
+      "icon": "inventory_2_outlined",
+      "url": "https://pub.dev/publishers/example.com/packages",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 4,
+      "position": 3,
+      "label": "Email",
+      "icon": "alternate_email_rounded",
+      "url": "mailto:you@example.com",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    }
+  ],
+  "stats": [
+    {
+      "id": 1,
+      "position": 0,
+      "value": "5+",
+      "label": "Years with Flutter",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "value": "14",
+      "label": "Apps shipped",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "value": "4.8★",
+      "label": "Avg. store rating",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 4,
+      "position": 3,
+      "value": "3",
+      "label": "Pub packages",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": 1,
+      "position": 0,
+      "title": "Languages",
+      "icon": "terminal_rounded",
+      "skills": [
+        "Dart",
+        "Kotlin",
+        "Swift",
+        "TypeScript",
+        "SQL"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "title": "Flutter",
+      "icon": "flutter_dash_rounded",
+      "skills": [
+        "Riverpod",
+        "Bloc",
+        "go_router",
+        "Custom painters",
+        "Animations",
+        "Platform channels",
+        "Impeller"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "title": "Backend & data",
+      "icon": "cloud_outlined",
+      "skills": [
+        "Firebase",
+        "Supabase",
+        "REST",
+        "GraphQL",
+        "Drift",
+        "Isar"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 4,
+      "position": 3,
+      "title": "Quality",
+      "icon": "verified_outlined",
+      "skills": [
+        "Unit & widget tests",
+        "Golden tests",
+        "Integration tests",
+        "Sentry",
+        "Accessibility"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 5,
+      "position": 4,
+      "title": "Delivery",
+      "icon": "rocket_launch_outlined",
+      "skills": [
+        "GitHub Actions",
+        "Fastlane",
+        "Codemagic",
+        "App Store / Play Console",
+        "Shorebird"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 6,
+      "position": 5,
+      "title": "Design",
+      "icon": "design_services_outlined",
+      "skills": [
+        "Figma",
+        "Material 3",
+        "Design tokens",
+        "Motion design"
+      ],
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "position": 0,
+      "title": "Northwind Field",
+      "subtitle": "iOS · Android · offline-first",
+      "summary": "Field-service app for 400+ technicians. Offline-first sync layer built on Drift with conflict resolution, cutting failed job submissions by 92%.",
+      "tags": [
+        "Flutter",
+        "Riverpod",
+        "Drift",
+        "Background sync"
+      ],
+      "imageUrl": null,
+      "repoUrl": "https://github.com/yourhandle/project",
+      "liveUrl": "https://example.com",
+      "caseStudyUrl": null,
+      "featured": true,
+      "accent": "#5B6CFF",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "title": "Cadence",
+      "subtitle": "Habit tracking · 60fps charts",
+      "summary": "A habit tracker with hand-rolled CustomPainter charts that stay at 60fps on low-end devices. 30k downloads, 4.8★ on both stores.",
+      "tags": [
+        "Flutter",
+        "CustomPainter",
+        "Isar",
+        "Widgets/Complications"
+      ],
+      "imageUrl": null,
+      "repoUrl": null,
+      "liveUrl": "https://example.com",
+      "caseStudyUrl": null,
+      "featured": true,
+      "accent": "#22D3EE",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "title": "flutter_snap_scroll",
+      "subtitle": "Open-source package",
+      "summary": "A physics-accurate snapping scroll package with 100% test coverage and golden tests across three platforms.",
+      "tags": [
+        "Dart",
+        "Package",
+        "Testing"
+      ],
+      "imageUrl": null,
+      "repoUrl": "https://github.com/yourhandle/package",
+      "liveUrl": null,
+      "caseStudyUrl": null,
+      "featured": false,
+      "accent": "#34D399",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 4,
+      "position": 3,
+      "title": "Mercado POS",
+      "subtitle": "Android · Windows",
+      "summary": "Point-of-sale for a regional grocery chain. Bluetooth printer and barcode scanner integration through custom platform channels.",
+      "tags": [
+        "Flutter",
+        "Platform channels",
+        "Bloc",
+        "Desktop"
+      ],
+      "imageUrl": null,
+      "repoUrl": null,
+      "liveUrl": null,
+      "caseStudyUrl": null,
+      "featured": false,
+      "accent": "#F59E0B",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 5,
+      "position": 4,
+      "title": "Atlas Design System",
+      "subtitle": "Internal component library",
+      "summary": "A themeable Material 3 component library shared by four apps, published to a private pub server and documented with Widgetbook.",
+      "tags": [
+        "Melos",
+        "Design tokens",
+        "Widgetbook"
+      ],
+      "imageUrl": null,
+      "repoUrl": null,
+      "liveUrl": null,
+      "caseStudyUrl": null,
+      "featured": false,
+      "accent": "#EC4899",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 6,
+      "position": 5,
+      "title": "Tidepool",
+      "subtitle": "Web · data visualisation",
+      "summary": "Flutter Web dashboard rendering 50k live data points with a custom canvas renderer and WASM-compiled aggregation.",
+      "tags": [
+        "Flutter Web",
+        "WASM",
+        "Charts"
+      ],
+      "imageUrl": null,
+      "repoUrl": null,
+      "liveUrl": "https://example.com",
+      "caseStudyUrl": null,
+      "featured": false,
+      "accent": "#8B5CF6",
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "position": 0,
+      "role": "Senior Flutter Developer",
+      "company": "Acme Studio",
+      "period": "Jan 2024 — Present",
+      "location": "Remote",
+      "highlights": [
+        "Lead mobile engineer on a fintech app with 200k monthly users.",
+        "Cut cold start from 3.1s to 1.2s by deferring plugin registration and trimming the initial widget tree.",
+        "Introduced golden tests and a GitHub Actions pipeline; release cycle went from two weeks to two days."
+      ],
+      "current": true,
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 2,
+      "position": 1,
+      "role": "Flutter Developer",
+      "company": "Bluebird Labs",
+      "period": "Mar 2021 — Dec 2023",
+      "location": "Manila, PH",
+      "highlights": [
+        "Shipped six client apps across health, logistics and retail.",
+        "Migrated a legacy native Android app to Flutter without losing the existing user base.",
+        "Mentored three juniors through their first production release."
+      ],
+      "current": false,
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    },
+    {
+      "id": 3,
+      "position": 2,
+      "role": "Mobile Developer",
+      "company": "Freelance",
+      "period": "Jun 2019 — Feb 2021",
+      "location": null,
+      "highlights": [
+        "Built MVPs for early-stage startups, from Figma to store listing.",
+        "Wrote the first version of a package now used by 1.2k projects."
+      ],
+      "current": false,
+      "createdAt": "2026-12-10T00:34:27.331Z",
+      "updatedAt": "2026-12-10T00:34:27.331Z"
+    }
+  ]
+}

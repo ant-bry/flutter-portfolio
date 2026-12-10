@@ -4,16 +4,17 @@ import 'dart:developer' as developer;
 import 'package:bloc/bloc.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-
-import 'app.dart';
-import 'bloc_observer.dart';
-import 'config/app_config.dart';
-import 'data/portfolio_repository.dart';
+import 'package:portfolio/app/app.dart';
+import 'package:portfolio/app/bloc_observer.dart';
+import 'package:portfolio/app/di/injection.dart';
+import 'package:portfolio/core/config/app_config.dart';
+import 'package:portfolio/features/portfolio/domain/repositories/portfolio_repository.dart';
 
 /// Shared startup path for every environment.
 ///
 /// Both entry points call this; the only difference between them is the
-/// [AppConfig] they hand over.
+/// [AppConfig] they hand over. Order matters: bindings, then logging and error
+/// hooks, then the service locator, then the widget tree.
 Future<void> bootstrap(AppConfig config) async {
   WidgetsFlutterBinding.ensureInitialized();
 
@@ -43,10 +44,12 @@ Future<void> bootstrap(AppConfig config) async {
     );
   }
 
+  await configureDependencies(config);
+
   runApp(
     PortfolioApp(
-      config: config,
-      repository: StaticPortfolioRepository(delay: config.simulatedLoadDelay),
+      config: getIt<AppConfig>(),
+      repository: getIt<PortfolioRepository>(),
     ),
   );
 }
